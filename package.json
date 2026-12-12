@@ -1,0 +1,8 @@
+{
+  "name": "small-business-site",
+  "version": "1.0.0",
+  "description": "One-page accessible site for a fictional mobile notary, checked with axe-core on every push.",
+  "scripts": { "test": "node tools/check.js index.html" },
+  "license": "MIT",
+  "dependencies": { "axe-core": "^4.10.0", "playwright": "^1.49.0" }
+}
